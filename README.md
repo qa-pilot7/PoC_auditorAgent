@@ -129,3 +129,5 @@ Dieses Projekt ist mit Unterstützung von Claude (Anthropic) entstanden, auch Co
 
 ## Beispielreport
 ![ReportExample](reportExample.png)
+
+![ReportExample](reportExample2.png)
