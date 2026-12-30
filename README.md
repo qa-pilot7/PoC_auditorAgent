@@ -1,4 +1,4 @@
-# PoC: Agentische Qualitätssicherung mit festen Leitplanken
+# PoC: Agentische Qualitätssicherung
 
 **Kann ein KI-Agent Testergebnisse auswerten, ohne dass die Kontrolle über die Freigabe verloren geht?**
 
