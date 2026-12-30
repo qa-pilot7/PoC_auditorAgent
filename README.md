@@ -126,3 +126,6 @@ tests/test_poc.py           9 Tests für Ergebnisse und Leitplanken
 ## Transparenz
 
 Dieses Projekt ist mit Unterstützung von Claude (Anthropic) entstanden, auch Code und Text. Der Toolshop ist ein Projekt von Testsmith und gehört nicht zu diesem Repository.
+
+## Beispielreport
+![ReportExample](reportExample.png)
